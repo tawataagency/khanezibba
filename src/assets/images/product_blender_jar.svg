@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#F6F5F3"/>
+  <ellipse cx="200" cy="264" rx="88" ry="11" fill="#E3E0DB"/>
+  <!-- Motor Base -->
+  <path d="M134 190 L266 190 L276 254 C276 258 272 260 266 260 L134 260 C128 260 124 258 124 254 Z" fill="#27272A"/>
+  <rect x="136" y="182" width="128" height="12" rx="4" fill="#52525B"/>
+  <!-- Brushed Steel Front Plate -->
+  <rect x="150" y="202" width="100" height="48" rx="10" fill="#E4E4E7"/>
+  <!-- Rotary Dial -->
+  <circle cx="200" cy="226" r="15" fill="#18181B" stroke="#71717A" stroke-width="2.5"/>
+  <line x1="200" y1="226" x2="207" y2="217" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Glass Pitcher -->
+  <path d="M144 58 L256 58 L242 182 L158 182 Z" fill="#E0F2FE" fill-opacity="0.55" stroke="#94A3B8" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Pitcher Handle -->
+  <path d="M255 72 C290 72 288 156 247 160" stroke="#3F3F46" stroke-width="11" stroke-linecap="round"/>
+  <!-- Spout -->
+  <path d="M144 58 L130 52 L145 76" fill="#E0F2FE" fill-opacity="0.55" stroke="#94A3B8" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Measurement Marks -->
+  <line x1="172" y1="92" x2="188" y2="92" stroke="#64748B" stroke-width="2" stroke-linecap="round"/>
+  <line x1="174" y1="116" x2="188" y2="116" stroke="#64748B" stroke-width="2" stroke-linecap="round"/>
+  <line x1="176" y1="140" x2="188" y2="140" stroke="#64748B" stroke-width="2" stroke-linecap="round"/>
+  <!-- Blades inside -->
+  <path d="M180 168 L220 162 M182 162 L218 168" stroke="#52525B" stroke-width="3" stroke-linecap="round"/>
+  <!-- Lid -->
+  <rect x="140" y="44" width="120" height="14" rx="5" fill="#18181B"/>
+  <rect x="184" y="34" width="32" height="12" rx="4" fill="#3F3F46"/>
+</svg>

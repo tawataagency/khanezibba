@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#F6F5F3"/>
+  <ellipse cx="200" cy="258" rx="84" ry="12" fill="#E3E0DB"/>
+  <!-- Purifier Cylinder Body -->
+  <rect x="132" y="48" width="136" height="206" rx="26" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="2"/>
+  <!-- Top Grille -->
+  <ellipse cx="200" cy="54" rx="58" ry="11" fill="#E4E4E7" stroke="#A1A1AA" stroke-width="1.5"/>
+  <!-- Display Ring -->
+  <circle cx="200" cy="96" r="18" fill="#18181B"/>
+  <circle cx="200" cy="96" r="13" fill="#27272A" stroke="#10B981" stroke-width="2.5"/>
+  <!-- 360 Intake Perforations -->
+  <g fill="#CBD5E1">
+    <circle cx="156" cy="144" r="3"/><circle cx="170" cy="144" r="3"/><circle cx="184" cy="144" r="3"/><circle cx="198" cy="144" r="3"/><circle cx="212" cy="144" r="3"/><circle cx="226" cy="144" r="3"/><circle cx="240" cy="144" r="3"/>
+    <circle cx="156" cy="160" r="3"/><circle cx="170" cy="160" r="3"/><circle cx="184" cy="160" r="3"/><circle cx="198" cy="160" r="3"/><circle cx="212" cy="160" r="3"/><circle cx="226" cy="160" r="3"/><circle cx="240" cy="160" r="3"/>
+    <circle cx="156" cy="176" r="3"/><circle cx="170" cy="176" r="3"/><circle cx="184" cy="176" r="3"/><circle cx="198" cy="176" r="3"/><circle cx="212" cy="176" r="3"/><circle cx="226" cy="176" r="3"/><circle cx="240" cy="176" r="3"/>
+    <circle cx="156" cy="192" r="3"/><circle cx="170" cy="192" r="3"/><circle cx="184" cy="192" r="3"/><circle cx="198" cy="192" r="3"/><circle cx="212" cy="192" r="3"/><circle cx="226" cy="192" r="3"/><circle cx="240" cy="192" r="3"/>
+    <circle cx="156" cy="208" r="3"/><circle cx="170" cy="208" r="3"/><circle cx="184" cy="208" r="3"/><circle cx="198" cy="208" r="3"/><circle cx="212" cy="208" r="3"/><circle cx="226" cy="208" r="3"/><circle cx="240" cy="208" r="3"/>
+    <circle cx="156" cy="224" r="3"/><circle cx="170" cy="224" r="3"/><circle cx="184" cy="224" r="3"/><circle cx="198" cy="224" r="3"/><circle cx="212" cy="224" r="3"/><circle cx="226" cy="224" r="3"/><circle cx="240" cy="224" r="3"/>
+  </g>
+</svg>

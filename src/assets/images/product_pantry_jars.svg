@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#F6F5F3"/>
+  <ellipse cx="200" cy="246" rx="135" ry="12" fill="#E3E0DB"/>
+  <!-- Tall Jar (Left) -->
+  <rect x="82" y="76" width="76" height="164" rx="14" fill="#FFFFFF" fill-opacity="0.7" stroke="#CBD5E1" stroke-width="2.5"/>
+  <rect x="88" y="138" width="64" height="96" rx="10" fill="#FDE68A" fill-opacity="0.65"/>
+  <rect x="84" y="64" width="72" height="16" rx="6" fill="#B45309"/>
+  <!-- Medium Jar (Center) -->
+  <rect x="168" y="106" width="74" height="134" rx="14" fill="#FFFFFF" fill-opacity="0.7" stroke="#CBD5E1" stroke-width="2.5"/>
+  <rect x="174" y="156" width="62" height="78" rx="10" fill="#92400E" fill-opacity="0.55"/>
+  <rect x="170" y="94" width="70" height="16" rx="6" fill="#B45309"/>
+  <!-- Small Jar (Right) -->
+  <rect x="252" y="136" width="68" height="104" rx="14" fill="#FFFFFF" fill-opacity="0.7" stroke="#CBD5E1" stroke-width="2.5"/>
+  <rect x="258" y="176" width="56" height="58" rx="10" fill="#D97706" fill-opacity="0.45"/>
+  <rect x="254" y="124" width="64" height="16" rx="6" fill="#B45309"/>
+</svg>

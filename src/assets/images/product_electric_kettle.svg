@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#F6F5F3"/>
+  <ellipse cx="195" cy="252" rx="90" ry="12" fill="#E3E0DB"/>
+  <!-- Base -->
+  <rect x="122" y="230" width="146" height="18" rx="6" fill="#27272A"/>
+  <rect x="130" y="226" width="130" height="6" rx="3" fill="#52525B"/>
+  <!-- Kettle Body -->
+  <defs>
+    <linearGradient id="steelBody" x1="125" y1="80" x2="265" y2="225" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F4F4F5"/>
+      <stop offset="35%" stop-color="#D4D4D8"/>
+      <stop offset="70%" stop-color="#A1A1AA"/>
+      <stop offset="100%" stop-color="#E4E4E7"/>
+    </linearGradient>
+  </defs>
+  <path d="M138 92 C136 140 128 190 132 226 L252 226 C256 190 248 140 242 92 Z" fill="url(#steelBody)" stroke="#71717A" stroke-width="2"/>
+  <!-- Spout -->
+  <path d="M138 112 L106 100 C102 98 102 104 108 110 L135 138 Z" fill="#D4D4D8" stroke="#71717A" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Handle -->
+  <path d="M244 102 C282 102 288 188 251 196" stroke="#18181B" stroke-width="14" stroke-linecap="round"/>
+  <path d="M244 102 C276 102 282 188 251 196" stroke="#3F3F46" stroke-width="5" stroke-linecap="round"/>
+  <!-- Lid -->
+  <path d="M136 92 C148 76 232 76 244 92 Z" fill="#E4E4E7" stroke="#71717A" stroke-width="2"/>
+  <rect x="176" y="70" width="28" height="10" rx="5" fill="#27272A"/>
+  <!-- Thermometer Dial -->
+  <circle cx="192" cy="158" r="22" fill="#FFFFFF" stroke="#52525B" stroke-width="3"/>
+  <circle cx="192" cy="158" r="17" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <path d="M192 158 L201 148" stroke="#DC2626" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="192" cy="158" r="3" fill="#27272A"/>
+  <!-- Water window -->
+  <rect x="226" y="130" width="8" height="72" rx="4" fill="#E0F2FE" stroke="#71717A" stroke-width="1.5"/>
+</svg>

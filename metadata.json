@@ -1,0 +1,8 @@
+{
+  "name": "خانه زیبا",
+  "description": "پیش‌نمایش فروشگاه اینترنتی خانه زیبا — فروشگاه لوازم خانگی",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
